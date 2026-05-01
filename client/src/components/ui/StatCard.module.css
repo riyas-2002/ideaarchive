@@ -1,0 +1,39 @@
+.card {
+  background: white;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.iconWrap {
+  width: 42px; height: 42px;
+  border-radius: var(--radius-sm);
+  display: grid; place-items: center;
+  flex-shrink: 0;
+  background: var(--surface-2);
+  color: var(--ink-soft);
+}
+
+.card.accent .iconWrap  { background: var(--accent-light);  color: var(--accent); }
+.card.green  .iconWrap  { background: var(--green-light);   color: var(--green);  }
+.card.blue   .iconWrap  { background: var(--blue-light);    color: var(--blue);   }
+.card.amber  .iconWrap  { background: var(--amber-light);   color: var(--amber);  }
+
+.content { display: flex; flex-direction: column; gap: 2px; }
+
+.value {
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1;
+}
+
+.label {
+  font-size: 0.8125rem;
+  color: var(--ink-muted);
+  font-weight: 400;
+}

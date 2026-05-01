@@ -1,0 +1,107 @@
+.page { display: flex; flex-direction: column; gap: 28px; }
+
+.header { display: flex; align-items: flex-start; justify-content: space-between; }
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.sub { font-size: 0.875rem; color: var(--ink-muted); margin-top: 4px; }
+
+.list { display: flex; flex-direction: column; gap: 10px; }
+
+.skeleton {
+  height: 88px;
+  background: linear-gradient(90deg, var(--surface-2) 25%, var(--surface-3) 50%, var(--surface-2) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: var(--radius-md);
+}
+
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.row {
+  background: white;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  transition: var(--transition);
+}
+
+.row:hover { border-color: var(--border-strong); box-shadow: var(--shadow-sm); }
+
+.rowLeft {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  flex: 1;
+  min-width: 0;
+}
+
+.rowIcon {
+  width: 34px; height: 34px;
+  background: var(--surface-2);
+  border-radius: var(--radius-sm);
+  display: grid; place-items: center;
+  color: var(--ink-faint);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.rowContent { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+
+.rowTitle {
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rowDesc {
+  font-size: 0.8375rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rowMeta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rowDate { font-size: 0.75rem; color: var(--ink-faint); }
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.empty span { font-size: 2.5rem; }
+
+.empty h3 {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  color: var(--ink);
+}
+
+.empty p { font-size: 0.9rem; color: var(--ink-muted); }

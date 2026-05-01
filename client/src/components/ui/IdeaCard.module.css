@@ -1,0 +1,182 @@
+.card {
+  background: white;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  cursor: default;
+  transition: var(--transition);
+  position: relative;
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.badges { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.menuWrap { position: relative; flex-shrink: 0; }
+
+.menuBtn {
+  width: 28px; height: 28px;
+  display: grid; place-items: center;
+  border-radius: var(--radius-sm);
+  color: var(--ink-faint);
+  transition: var(--transition);
+}
+
+.menuBtn:hover { background: var(--surface-2); color: var(--ink-soft); }
+
+.menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  background: white;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  min-width: 140px;
+  overflow: hidden;
+  z-index: 50;
+}
+
+.menu button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 9px 14px;
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+  transition: var(--transition);
+}
+
+.menu button:hover { background: var(--surface-2); color: var(--ink); }
+.menu button.danger { color: #b91c1c; }
+.menu button.danger:hover { background: #fee2e2; }
+
+.title {
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.desc {
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.date {
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+}
+
+.priority {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 2px 7px;
+  border-radius: 100px;
+}
+
+.low    { background: var(--surface-2); color: var(--ink-muted); }
+.medium { background: var(--blue-light); color: var(--blue); }
+.high   { background: #fee2e2; color: #b91c1c; }
+
+/* ── picked / published variants ── */
+.pickedCard {
+  border-color: var(--green);
+  background: linear-gradient(135deg, white 88%, rgba(45,122,79,0.04) 100%);
+}
+
+.publishedCard {
+  border-color: var(--blue);
+  background: linear-gradient(135deg, white 88%, rgba(37,83,168,0.04) 100%);
+}
+
+.pickedRibbon {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--green);
+  background: var(--green-light);
+  padding: 5px 12px;
+  margin: -20px -20px 0;
+  border-bottom: 1px solid rgba(45,122,79,0.15);
+}
+
+.publishedRibbon {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--blue);
+  background: var(--blue-light);
+  padding: 5px 12px;
+  margin: -20px -20px 0;
+  border-bottom: 1px solid rgba(37,83,168,0.15);
+}
+
+/* ── publish menu item ── */
+.publish { color: var(--blue) !important; }
+.publish:hover { background: var(--blue-light) !important; }
+
+.viewFeedLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 9px 14px;
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+  transition: var(--transition);
+  font-family: var(--font-body);
+}
+.viewFeedLink:hover { background: var(--surface-2); color: var(--ink); }
+
+/* ── footer icons ── */
+.footerRight {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.feedBadge {
+  width: 20px; height: 20px;
+  display: grid; place-items: center;
+  background: var(--blue-light);
+  color: var(--blue);
+  border-radius: 4px;
+}
+
+.zapBadge {
+  width: 20px; height: 20px;
+  display: grid; place-items: center;
+  background: var(--green-light);
+  color: var(--green);
+  border-radius: 4px;
+}

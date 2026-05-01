@@ -1,0 +1,95 @@
+.page { display: flex; flex-direction: column; gap: 40px; }
+
+.header { text-align: center; }
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.sub { font-size: 0.9rem; color: var(--ink-muted); margin-top: 6px; }
+
+.stage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 380px;
+}
+
+.card {
+  background: white;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  max-width: 540px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cardGlow {
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 180px; height: 180px;
+  background: radial-gradient(circle, rgba(212,98,42,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.cardBadges { display: flex; gap: 8px; }
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.cardDesc {
+  font-size: 0.9375rem;
+  color: var(--ink-soft);
+  line-height: 1.65;
+}
+
+.tags { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.tag {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  background: var(--surface-2);
+  padding: 3px 10px;
+  border-radius: 100px;
+}
+
+.cardActions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+
+.prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  padding: 48px 24px;
+}
+
+.promptIcon {
+  width: 64px; height: 64px;
+  background: var(--accent-light);
+  color: var(--accent);
+  border-radius: var(--radius-md);
+  display: grid; place-items: center;
+}
+
+.prompt h2 {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  color: var(--ink);
+}
+
+.prompt p { font-size: 0.9rem; color: var(--ink-muted); max-width: 320px; }
